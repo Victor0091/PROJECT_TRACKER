@@ -1,0 +1,22 @@
+{
+    "users": [
+        {
+            "name": "Alex",
+            "email": "alex@email.com",
+            "projects": [
+                {
+                    "title": "CLI Tool",
+                    "description": "",
+                    "due_date": "",
+                    "tasks": [
+                        {
+                            "title": "Implement add-task",
+                            "assigned_to": "Alex",
+                            "status": "Completed"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
