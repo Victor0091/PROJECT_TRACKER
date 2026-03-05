@@ -1,22 +1,40 @@
 {
     "users": [
         {
-            "name": "Alex",
-            "email": "alex@email.com",
+            "name": "Koech",
+            "email": "Koech@email.com",
             "projects": [
                 {
                     "title": "CLI Tool",
-                    "description": "",
+                    "description": "Building a Linga Terminal App",
                     "due_date": "",
                     "tasks": [
                         {
                             "title": "Implement add-task",
-                            "assigned_to": "Alex",
+                            "assigned_to": "Koech",
                             "status": "Completed"
                         }
                     ]
                 }
             ]
-        }
+        },
+        {
+            "name": "Victor",
+            "email": "victor@email.com",
+            "projects": [
+                {
+                    "title": "CLI Tool",
+                    "description": "Build CLI App",
+                    "due_date": "",
+                    "tasks": [
+                        {
+                            "title": "Write code",
+                            "assigned_to": "Victor",
+                            "status": "Completed"
+                        }
+                    ]
+                }
+            ]
+        }    
     ]
 }
